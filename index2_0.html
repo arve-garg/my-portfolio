@@ -120,6 +120,7 @@
     position:fixed;top:0;left:0;width:100%;z-index:1000;
     display:flex;align-items:center;justify-content:space-between;
     padding:18px 40px;
+    gap:24px;
     background:rgba(5,5,5,0.55);
     backdrop-filter:blur(14px) saturate(140%);
     border-bottom:1px solid var(--line);
@@ -157,6 +158,8 @@
     letter-spacing: 1px;
     transition: all 0.3s;
     pointer-events: auto;
+    flex-shrink: 0;
+    white-space: nowrap;
   }
   .theme-btn:hover {
     border-color: var(--orange);
@@ -168,7 +171,7 @@
     box-shadow:0 0 10px var(--red);margin-right:8px;animation:pulse 1.6s infinite;
   }
   @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.3;}}
-  .nav-status{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--text-dim);letter-spacing:1px; display: flex; align-items: center; gap: 4px;}
+  .nav-status{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--text-dim);letter-spacing:1px; display: flex; align-items: center; gap: 4px; flex-shrink:0; white-space:nowrap;}
 
   /* ---------- HERO / CANVASES ---------- */
   .hero-wrap{
@@ -720,8 +723,8 @@
     <div class="reveal-copy">
       <span class="tag">// 01 SIGNAL</span>
       <h2 class="section-title">What's under<br>the chrome.</h2>
-      <p>I'm Arve — I build things at the intersection of machine learning and real products: forecasting systems, RAG pipelines, and interfaces engineered to feel alive.</p>
-      <p>Currently deep in an ML/Data Science internship, shipping weekly production-grade systems, and competing in hackathons where 48 hours has to become a working demo.</p>
+      <p>I'm Arve — a BTech CSE (Data Science) student at Sikkim Manipal Institute of Technology (2024–2028), building at the intersection of machine learning, agentic AI, and real products: forecasting systems, RAG pipelines, and interfaces engineered to feel alive.</p>
+      <p>Currently deep in an ML/Data Science internship, shipping weekly production-grade systems, developing an agentic AI system for automated data analysis, and competing in hackathons where 48 hours has to become a working demo.</p>
       <p class="mono" style="color:var(--red);font-size:.8rem;letter-spacing:1px;">HOVER THE PANEL — →</p>
     </div>
     <div class="wave-stage" id="waveStage">
@@ -733,7 +736,7 @@
 
 <section class="block stats-section" id="stats">
   <div class="stats-grid">
-    <div class="stat-card"><div class="stat-num" data-count="5">0</div><div class="stat-label">Shipped Projects</div></div>
+    <div class="stat-card"><div class="stat-num" data-count="7">0</div><div class="stat-label">Shipped Projects</div></div>
     <div class="stat-card"><div class="stat-num" data-count="3">0</div><div class="stat-label">Forecast Models Fused</div></div>
     <div class="stat-card"><div class="stat-num" data-count="48">0</div><div class="stat-label">Hour Hackathon Sprints</div></div>
     <div class="stat-card"><div class="stat-num" data-count="100" data-suffix="%">0</div><div class="stat-label">Obsessed With Detail</div></div>
@@ -766,6 +769,16 @@
       <span class="tl-date">HACKATHON</span>
       <h3>DIG // Core</h3>
       <p>Built a multimodal Graph-RAG document intelligence engine in 48 hours — knowledge graphs fused with vector search.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-date">HACKATHON 2025</span>
+      <h3>GAEP — AI Event Planner Bot</h3>
+      <p>Built an AI-driven event planning system with a cloud-based database, automating scheduling, task allocation, and dynamic planning suggestions.</p>
+    </div>
+    <div class="tl-item">
+      <span class="tl-date">ONGOING</span>
+      <h3>Agentic AI for Data Analysis</h3>
+      <p>Building an agent-based system for automated data cleaning, preprocessing, statistical analysis, and pattern/anomaly detection with recommendation modules.</p>
     </div>
     <div class="tl-item">
       <span class="tl-date">ONGOING</span>
@@ -808,6 +821,18 @@
     </div>
     <div class="proj-card">
       <div class="proj-num">PROJ / 05</div>
+      <h3>GAEP — AI Event Planner Bot</h3>
+      <p>Hackathon build (2025) — an AI-driven event planning system automating scheduling and task allocation on a cloud-based database, with intelligent decision-making and dynamic planning suggestions.</p>
+      <div class="proj-tags"><span>Agentic AI</span><span>Cloud DB</span><span>Automation</span></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-num">PROJ / 06</div>
+      <h3>Agentic AI for Data Analysis</h3>
+      <p>Ongoing build — an agent-based system for automated data cleaning, preprocessing, and transformation, with statistical analysis and recommendation modules for pattern detection and anomaly identification.</p>
+      <div class="proj-tags"><span>Agentic AI</span><span>Python</span><span>Pandas</span></div>
+    </div>
+    <div class="proj-card">
+      <div class="proj-num">PROJ / 07</div>
       <h3>House Price Predictor</h3>
       <p>Regression baseline project — Linear Regression vs Random Forest on the classic Kaggle Housing dataset, tuned and compared for generalization.</p>
       <div class="proj-tags"><span>Regression</span><span>Random Forest</span></div>
@@ -823,10 +848,16 @@
   </div>
   <div class="stack-grid">
     <div class="stack-chip"><span>Python</span></div>
+    <div class="stack-chip"><span>C</span></div>
+    <div class="stack-chip"><span>Java</span></div>
+    <div class="stack-chip"><span>SQL</span></div>
+    <div class="stack-chip"><span>MySQL / PL-SQL</span></div>
     <div class="stack-chip"><span>scikit-learn</span></div>
     <div class="stack-chip"><span>XGBoost</span></div>
     <div class="stack-chip"><span>Prophet</span></div>
     <div class="stack-chip"><span>SARIMA</span></div>
+    <div class="stack-chip"><span>Pandas / NumPy</span></div>
+    <div class="stack-chip"><span>Matplotlib / Seaborn</span></div>
     <div class="stack-chip"><span>Streamlit</span></div>
     <div class="stack-chip"><span>React / Next.js</span></div>
     <div class="stack-chip"><span>FastAPI</span></div>
@@ -834,6 +865,10 @@
     <div class="stack-chip"><span>Redis</span></div>
     <div class="stack-chip"><span>Qdrant</span></div>
     <div class="stack-chip"><span>NetworkX</span></div>
+    <div class="stack-chip"><span>Google Colab</span></div>
+    <div class="stack-chip"><span>Jupyter Notebook</span></div>
+    <div class="stack-chip"><span>VS Code</span></div>
+    <div class="stack-chip"><span>IntelliJ / PyCharm</span></div>
   </div>
 </section>
 
@@ -870,14 +905,16 @@
   </div>
   <div class="skills-wrap" id="skillsWrap">
     <div>
-      <div class="skill-row" data-pct="92"><div class="skill-label"><span>Python / ML Modeling</span><span class="pct">92%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+      <div class="skill-row" data-pct="92"><div class="skill-label"><span>Python (Pandas / NumPy / scikit-learn)</span><span class="pct">92%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
       <div class="skill-row" data-pct="85"><div class="skill-label"><span>Forecasting (SARIMA / Prophet / XGBoost)</span><span class="pct">85%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
       <div class="skill-row" data-pct="80"><div class="skill-label"><span>Data Viz & Dashboards (Streamlit)</span><span class="pct">80%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+      <div class="skill-row" data-pct="75"><div class="skill-label"><span>SQL / MySQL / PL-SQL</span><span class="pct">75%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
     </div>
     <div>
       <div class="skill-row" data-pct="83"><div class="skill-label"><span>React / Next.js</span><span class="pct">83%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
       <div class="skill-row" data-pct="78"><div class="skill-label"><span>FastAPI / Backend Systems</span><span class="pct">78%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
       <div class="skill-row" data-pct="88"><div class="skill-label"><span>Rapid Prototyping (Hackathon Mode)</span><span class="pct">88%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
+      <div class="skill-row" data-pct="70"><div class="skill-label"><span>C / Java</span><span class="pct">70%</span></div><div class="skill-track"><div class="skill-fill"></div></div></div>
     </div>
   </div>
 </section>
@@ -890,9 +927,19 @@
   </div>
   <div class="cert-grid">
     <div class="cert-card">
-      <span class="cert-icon">// INSTITUTION</span>
-      <h3>SMIT — Engineering Program</h3>
-      <p>Coursework spanning ML fundamentals, systems design, and applied cybersecurity & cyber law (IT Act 2000, NIST CSF, ISO 27001, GDPR, DPDP Act 2023).</p>
+      <span class="cert-icon">// EDUCATION</span>
+      <h3>SMIT — BTech CSE (Data Science)</h3>
+      <p>Sikkim Manipal Institute of Technology, 2024–2028. CGPA 7.5. Coursework: Data Structures & Algorithms, DAA, OOP Concepts, Computer Architecture.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// CERTIFICATION</span>
+      <h3>100 Days of Python Bootcamp</h3>
+      <p>By Angela Yu — a comprehensive, project-based deep dive into Python fundamentals through advanced application building.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// CERTIFICATION</span>
+      <h3>Backend REST API — Python & Django</h3>
+      <p>Hands-on course covering building and deploying backend REST APIs using Python and the Django framework.</p>
     </div>
     <div class="cert-card">
       <span class="cert-icon">// INTERNSHIP</span>
@@ -902,7 +949,57 @@
     <div class="cert-card">
       <span class="cert-icon">// COMPETITION</span>
       <h3>Hackathon Track Record</h3>
-      <p>Built and pitched DIG // Core, a Graph-RAG multimodal system, end-to-end in a 48-hour sprint — from architecture to live demo.</p>
+      <p>Built and pitched DIG // Core (Graph-RAG multimodal system) and GAEP (AI event planner bot), each end-to-end in 48-hour sprints — from architecture to live demo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="extracurricular">
+  <div class="section-head">
+    <span class="tag">// 04.6 LEADERSHIP</span>
+    <h2 class="section-title">Extracurricular & Leadership</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="cert-grid">
+    <div class="cert-card">
+      <span class="cert-icon">// DESIGN</span>
+      <h3>Director of Design — SMITMUN</h3>
+      <p>Leading branding and design strategy across organizational events (present role).</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// DESIGN</span>
+      <h3>Designer in Chief — ED Board, SMITSONIAN</h3>
+      <p>Designed the college's yearly magazine end to end.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// DESIGN</span>
+      <h3>Chief Designer — Student Council (2026)</h3>
+      <p>Managed visual identity and creative outputs for the student council.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// DESIGN</span>
+      <h3>Design Coordinator — KAALRAV 2026</h3>
+      <p>Managed end-to-end design for a large-scale cultural fest.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// MUN</span>
+      <h3>Executive Board Member — INTRAMUN (UNHRC) 2026</h3>
+      <p>Served as Rapporteur for the UNHRC committee.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// MUN</span>
+      <h3>Honourable Mention — INTRAMUN 2025 (UNHRC)</h3>
+      <p>Represented New Zealand, demonstrating strong diplomacy and negotiation skills.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// OPERATIONS</span>
+      <h3>Intern USG — SMITMUN 2025</h3>
+      <p>Assisted in organizational and operational management for the conference.</p>
+    </div>
+    <div class="cert-card">
+      <span class="cert-icon">// AWARD</span>
+      <h3>Winner — Prompt Extravaganza, Tech Adrishta 2024</h3>
+      <p>First place in a prompt engineering competition.</p>
     </div>
   </div>
 </section>
@@ -1055,6 +1152,7 @@
   <p class="contact-sub">Open to internships, hackathon teams, and interesting ML problems. Ping the uplink.</p>
   <div class="contact-links">
     <a class="contact-btn" href="mailto:gargarve1947@gmail.com">EMAIL_ME</a>
+    <a class="contact-btn" href="tel:+918168932901">CALL_ME</a>
     <a class="contact-btn" href="https://github.com/arve-garg" target="_blank">GITHUB</a>
     <a class="contact-btn" href="https://www.linkedin.com/in/arve-garg-14878931a/" target="_blank">LINKEDIN</a>
   </div>
@@ -1286,6 +1384,7 @@ const hoverWindow = new THREE.Mesh(
   new THREE.MeshBasicMaterial({map:matrixTex, transparent:true, opacity:0, depthTest:false})
 );
 hoverWindow.renderOrder = 999;
+hoverWindow.visible = false; // NOTE: matrix hover window disabled per request
 scene.add(hoverWindow);
 
 const raycaster = new THREE.Raycaster();
@@ -1317,7 +1416,7 @@ function updateHoverWindow(){
     
     hoverTargetPos.copy(hit.point).addScaledVector(normal, 0.08);
     hoverTargetQuat.copy(camera.quaternion);
-    hoverTargetOpacity = 0.94;
+    hoverTargetOpacity = 0; // NOTE: matrix hover window disabled per request (was 0.94)
   } else {
     coreHovered = false;
     hoverTargetOpacity = 0; 
@@ -1670,30 +1769,38 @@ setInterval(loadActivityData, 1000 * 60 * 5);
       printLine('  clear        — wipe the terminal');
     },
     whoami: ()=>{
-      printLine('ARVE — ML engineer & builder. Currently deep in an ML/Data');
-      printLine('Science internship, shipping forecasting systems, RAG pipelines,');
-      printLine('and interfaces engineered to feel alive.');
+      printLine('ARVE MOHAN GARG — BTech CSE (Data Science), SMIT, 2024-2028.');
+      printLine('ML engineer & builder. Currently deep in an ML/Data Science');
+      printLine('internship, shipping forecasting systems, agentic AI, RAG');
+      printLine('pipelines, and interfaces engineered to feel alive.');
     },
     projects: ()=>{
       printLine('PROJ/01  DIG // Core — Graph-RAG multimodal engine');
       printLine('PROJ/02  Sales Forecasting & Demand Intelligence');
       printLine('PROJ/03  Employee Attrition Predictor');
       printLine('PROJ/04  Sigmaira Lead Engine');
-      printLine('PROJ/05  House Price Predictor');
+      printLine('PROJ/05  GAEP — AI Event Planner Bot');
+      printLine('PROJ/06  Agentic AI for Data Analysis');
+      printLine('PROJ/07  House Price Predictor');
     },
     skills: ()=>{
-      printLine('Python / ML Modeling ........ 92%');
+      printLine('Python (Pandas/NumPy/scikit-learn) 92%');
       printLine('Forecasting .................. 85%');
       printLine('Dashboards (Streamlit) ....... 80%');
+      printLine('SQL / MySQL / PL-SQL ......... 75%');
       printLine('React / Next.js .............. 83%');
       printLine('FastAPI / Backend ............ 78%');
       printLine('Hackathon Sprinting .......... 88%');
+      printLine('C / Java ...................... 70%');
     },
     stack: ()=>{
-      printLine('Python · scikit-learn · XGBoost · Prophet · SARIMA · Streamlit');
+      printLine('Python · C · Java · SQL · MySQL / PL-SQL');
+      printLine('scikit-learn · XGBoost · Prophet · SARIMA · Streamlit');
       printLine('React / Next.js · FastAPI · PostgreSQL · Redis · Qdrant · NetworkX');
+      printLine('Google Colab · Jupyter Notebook · VS Code · IntelliJ · PyCharm');
     },
     contact: ()=>{
+      printLine('PHONE:    +91 8168932901');
       printLine('EMAIL:    gargarve1947@gmail.com');
       printLine('GITHUB:   github.com/arve-garg');
       printLine('LINKEDIN: linkedin.com/in/arve-garg-14878931a');
