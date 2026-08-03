@@ -20,9 +20,11 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: python -m pip install requests python-dateutil
+        run: python -m pip install --upgrade pip && python -m pip install requests
 
-      - name: Generate activity JSON
+      - name: Generate activity JSON (uses ${{ secrets.GITHUB_TOKEN }})
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_activity_json.py
 
       - name: Commit and push updated activity file
